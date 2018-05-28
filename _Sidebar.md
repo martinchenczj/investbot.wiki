@@ -1,1 +1,1 @@
-TEST
+Welcome to investbot wiki.
